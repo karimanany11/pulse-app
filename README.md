@@ -6,6 +6,8 @@
 
 ## التحميل
 
+أسهل طريق هو [صفحة التحميل على موقع Pulse](https://pulse-cd6fb.web.app/app/): بتختار النسخة المناسبة لجهازك. أو من هنا:
+
 - **[نزّل متصفح Pulse](https://github.com/karimanany11/pulse-app/releases/latest/download/Pulse-tablet.apk)** لمعظم التابلتات والموبايلات
 - **[نسخة الأجهزة القديمة](https://github.com/karimanany11/pulse-app/releases/latest/download/Pulse-old-tablet.apk)** لو الأولى قالتلك إنها مش متوافقة
 
