@@ -6,5 +6,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: gh release create v1.6 Pulse-tablet.apk Pulse-old-tablet.apk --target main --title "Pulse 1.6" --notes "أصوات جديدة لزرار Pulse، وولي أمرك بيشوف على تليجرام سجل مذاكرتك بالوقت، وإمتى فتحت التطبيق وقفلته."
+      - run: gh release create v1.7 Pulse-tablet.apk Pulse-old-tablet.apk --target main --title "Pulse 1.7" --notes "الملزمة بتتعمل وانت في محاضرتك، والزرار الدهبي بيقولك وصلت لفين، وبيوصلك إشعار لما تخلص."
         env: { GH_TOKEN: "${{ github.token }}" }
