@@ -6,5 +6,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: gh release create v1.4 Pulse-tablet.apk Pulse-old-tablet.apk --target main --title "Pulse 1.4" --notes "زرار Pulse بيفتح على حسابك على طول. والكويز بيفتح لما المحاضرة تخلص، وكل فيديو بتذكرة واحدة."
+      - run: gh release create v1.5 Pulse-tablet.apk Pulse-old-tablet.apk --target main --title "Pulse 1.5" --notes "لو مدرسك مشترك في Pulse، محاضراتك على منصته بتتسجّل لوحدها. وفيديوهات الترفيه على يوتيوب مش بتتحسب محاضرات."
         env: { GH_TOKEN: "${{ github.token }}" }
