@@ -6,5 +6,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: gh release create v1.3 Pulse-tablet.apk Pulse-old-tablet.apk --target main --title "Pulse 1.3" --notes "العداد بيبدأ ويقف مع الفيديو لوحده، ولما يخلص تتسجّل «خلصت». وأصوات جديدة لزراير المتصفح."
+      - run: gh release create v1.4 Pulse-tablet.apk Pulse-old-tablet.apk --target main --title "Pulse 1.4" --notes "زرار Pulse بيفتح على حسابك على طول. والكويز بيفتح لما المحاضرة تخلص، وكل فيديو بتذكرة واحدة."
         env: { GH_TOKEN: "${{ github.token }}" }
